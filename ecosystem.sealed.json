@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-digital-twin-runtime",
+  "iv": "UY3FSiPVhNSZabg4",
+  "authTag": "Hke7VPT60QBQGGltVF868g",
+  "ciphertext": "8YtWcWiXZ0kqs_RP7hLIAlRDPo6fD4kxiSzs_x5t_nPs1JKwCQvT1YUNo7mjkGTsnJkNv7qbim_AEopoiuKRWuT_ZAOq6NnTOuaemld8ulXbDj7kM4nVaDpfvFr9G86yhEEnAZaddDhHSzkkQLCi4Z8ZeBGK6AEeIPmybYRJvhItopTAe6ykbiq08c1jFI6VSdU_PdcWlctus4wQh9dZIT3OMx2LsACfBonr-1DhR_4v2IowtoYrsC8SmnWenBU7EI4NgqcHvHBETdZuRRei6IxZeTzrPobEH1OWkZIj5wFuBL6gGZDOq8Uaejnb24XtUjXDfASGVFNpkxrpovrN3bPL0cK3Xll1BdWQGYzDBXnr5iVSaABcyyg9tOWB0HVTx58lnE0VmCWSfT-pdGiKZ_lIasLCstEjFPkK1k5I6dslOqO0kJk0Fpa3XU0ulJjtpGu0T9xLii5VNmcPbDqlhg1nVoJhmRkBM5Dhji1rzWROaPAsYFkOoET4FuhnPxGpXVvGrvPaVBFyuP5u-jM7MwIlRU6vhxzfZzeEq6dNPmtA5YX6aCeAXjpW7NVwrtEAohMENfnyXIv-Wb0b-Ol01OtnL8glRpltbYrOlOUB5QwhUZklc4X2SCUG94DdBdA_cTxEkPaZdesGzrh44Dh10YvOjmlW-ZANVBJayh0JYDmBugIhp0_9MEhiACp7Vhp0gRWdHci4i1NW-1pw_RbQ5ZZ_ZSFcG6NUIXBpG0VRRexre-8-8FamsXTtct5DoQ",
+  "encryptedAt": "2026-12-11T06:29:13.613Z"
+}
