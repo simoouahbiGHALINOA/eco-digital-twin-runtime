@@ -58,3 +58,15 @@ for related projects and shared tooling.
 [Repository](https://github.com/simoouahbiGHALINOA/eco-digital-twin-runtime) | [README](https://github.com/simoouahbiGHALINOA/eco-digital-twin-runtime#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-digital-twin-runtime/blob/main/LICENSE.md)
 
 </div>
+
+<!-- ECO-SYS PROFILE START -->
+## 🌿 Project and live website
+
+**Digital Twin Runtime** - Python deterministic step-based digital twin simulation starter
+
+🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-digital-twin-runtime/](https://simoouahbighalinoa.github.io/eco-digital-twin-runtime/)
+
+🌍 This repository is part of ECO-SYS. Developers, researchers, educators, and community members are invited to explore the project, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+
+✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+<!-- ECO-SYS PROFILE END -->
